@@ -1,0 +1,5 @@
+{
+  "name": "PEA Mechanical Job Management",
+  "description": "A modern, responsive web application for managing mechanical maintenance jobs, user authentication, and reporting, connected to Google Sheets.",
+  "requestFramePermissions": []
+}
