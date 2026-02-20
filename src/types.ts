@@ -1,3 +1,4 @@
+
 export interface User {
   id: string;
   name: string;
@@ -33,10 +34,14 @@ export interface Job {
 }
 
 export interface Operation {
-  date: string;
+  id: string;
+  jobId?: string;
+  seq: string;
+  startDate: string;
+  endDate: string;
   workers: Array<{ id: string; name: string; imgPath: string }>;
   location: string;
-  detail: string;
+  remark: string;
 }
 
 export interface Part {

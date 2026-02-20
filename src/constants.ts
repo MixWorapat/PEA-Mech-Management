@@ -1,7 +1,8 @@
-// Replace this URL with your actual Google Apps Script Web App URL after deployment
-export const API_URL = 'https://script.google.com/macros/s/AKfycbwL17j3PQO5ExvgqrjuGjF-UoCCRi3cRDVER0YGaO4Xa17LJFh_1e80n-YSzJm1FFgA/exec';
 
-export const DEPARTMENTS = ['ผซก.1', 'ผซก.2', 'ผทค.', 'ผซค.', 'ผพจ.', 'ผจส.'];
+// Replace this URL with your actual Google Apps Script Web App URL after deployment
+export const API_URL = 'https://script.google.com/macros/s/AKfycbzXNgP5G-IzwWFqSXztdyvG-l0f0X54zz_393lMy0RVJg7cSTgwInhFYpkFp3-cZ2ht5w/exec';
+
+export const DEPARTMENTS = ['ผซก.1', 'ผซก.2', 'ผทค.', 'ผซค.', 'ผพจ.'];
 
 // Updated to match the specific logic in the prototype
 export const STATUS_COLORS: Record<string, string> = {
